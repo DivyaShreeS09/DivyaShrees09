@@ -26,8 +26,6 @@ for i,w in enumerate(weeks):
   month=dt.strftime("%b")
   if month!=last:
    s.append(f'<text x="{x}" y="374" fill="#C5C1B8" font-size="11">{month}</text>');last=month
-for i in range(28):
- s.append(f'<circle cx="{12+i*137%1176}" cy="{8+i*71%400}" r="{1.5 if i%4==0 else .7}" fill="#FFE9B6"><animate attributeName="opacity" values=".1;.8;.1" dur="{3+i%5}s" repeatCount="indefinite"/></circle>')
 s.append('<text x="1170" y="400" text-anchor="end" fill="#C5C1B8" font-size="11">GitHub data · '+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+'</text></g></svg>')
 os.makedirs("dist",exist_ok=True)
 open("dist/activity.svg","w").write("".join(s))
