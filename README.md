@@ -4,6 +4,10 @@
 B.E. Computer Science & Engineering (AI & ML) · Sathyabama Institute of Science and Technology
 </div>
 
+<img src="./assets/portfolio/overview.svg" width="100%" alt="40+ GSSoC merged pull requests; 2 featured live demos; 5 featured project repositories"/>
+
+<img src="./assets/portfolio/about.svg" width="100%" alt="About me — AI/ML and full-stack developer building practical intelligent systems"/>
+
 <img src="./assets/portfolio/work-heading.svg" width="100%" alt="Featured work"/>
 
 <p align="center">
@@ -48,6 +52,8 @@ B.E. Computer Science & Engineering (AI & ML) · Sathyabama Institute of Science
 <img src="./assets/portfolio/community.svg" width="100%" alt="HiveMind and GDSC SIST — Technical Team Member; WiCyS — Campus software development; GSSoC — Contributor and Ambassador; PiBuddy — Human–Robot Interaction Research"/>
 
 <img src="./assets/portfolio/activity-heading.svg" width="100%" alt="GitHub activity"/>
+
+<img src="./assets/portfolio/activity.svg" width="100%" alt="GSSoC open source contributions"/>
 
 [Explore contributions and repositories](https://github.com/DivyaShreeS09?tab=overview)
 
