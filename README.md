@@ -3,7 +3,7 @@
 
 </div>
 
-<img src="./assets/portfolio/about.svg" width="100%" alt="About me — AI/ML and full-stack developer building practical intelligent systems"/>
+<img src="./assets/portfolio/about-me.svg" width="100%" alt="About me — AI/ML and full-stack developer building practical intelligent systems"/>
 
 <img src="./assets/portfolio/work-heading.svg" width="100%" alt="Featured work"/>
 
