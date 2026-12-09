@@ -1,5 +1,5 @@
 import os,json,urllib.request,datetime,html
-q='''{user(login:"DivyaShreeS09"){repositories(privacy:PUBLIC,ownerAffiliations:OWNER,first:100){totalCount nodes{stargazerCount} pageInfo{hasNextPage}} contributionsCollection{totalCommitContributions totalPullRequestContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}}}'''
+q='''{user(login:"DivyaShreeS09"){repositories(privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false,first:100){totalCount nodes{stargazerCount} pageInfo{hasNextPage}} contributionsCollection{totalCommitContributions totalPullRequestContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}}}'''
 req=urllib.request.Request("https://api.github.com/graphql",data=json.dumps({"query":q}).encode(),headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Content-Type":"application/json","User-Agent":"profile-dashboard"})
 j=json.load(urllib.request.urlopen(req)); assert not j.get("errors"),j
 u=j["data"]["user"]; c=u["contributionsCollection"]; cal=c["contributionCalendar"]; weeks=cal["weeks"]; days=[d for w in weeks for d in w["contributionDays"]]; run=best=0
@@ -31,3 +31,7 @@ for i in range(28):
 s.append('<text x="1170" y="400" text-anchor="end" fill="#D8C3E8" font-size="11">GitHub data · '+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+'</text></g></svg>')
 os.makedirs("dist",exist_ok=True)
 open("dist/activity.svg","w").write("".join(s))
+hero=open("assets/portfolio/hero.svg").read()
+import re
+hero=re.sub(r'(<text x="740" y="300"[^>]*>)[^<]*(</text>)',lambda m:m[1]+str(repos["totalCount"])+m[2],hero)
+open("dist/hero.svg","w").write(hero)
