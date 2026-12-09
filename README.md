@@ -1,19 +1,19 @@
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=200&section=header&text=Divya%20Shree%20S&fontColor=ffffff&fontSize=48&animation=fadeIn" alt="Divya Shree S"/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AI%2FML+%26+Full-Stack+Developer;Multi-Agent+Systems+Builder;Learning.+Building.+Evolving." alt="AI/ML & Full-Stack Developer · Multi-Agent Systems Builder"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1800&color=58A6FF&center=true&vCenter=true&width=650&lines=AI%2FML+%26+Full-Stack+Developer;Multi-Agent+Systems+Builder" alt="AI/ML & Full-Stack Developer · Multi-Agent Systems Builder"/>
 </div>
 
 ## About me
 
 **Building Intelligent Systems · AI/ML & Full-Stack Developer · Multi-Agent Systems Builder**
 
-B.E. CSE (AI & ML) student at Sathyabama Institute of Science and Technology, Chennai. Explorer, tech enthusiast and builder — turning ideas into working AI systems with a strong focus on fundamentals and hands-on execution.
+B.E. CSE (AI & ML) student at Sathyabama Institute of Science and Technology, Chennai. Building applied AI and full-stack systems that turn complex real-world problems into practical software.
 
-**CGPA:** 9.11 · [LinkedIn](https://www.linkedin.com/in/divya-shree-s-a955313a9/)
+[LinkedIn](https://www.linkedin.com/in/divya-shree-s-a955313a9/)
 
 <div align="center">
 
-![CGPA 9.11](https://img.shields.io/badge/CGPA%209.11-2563EB?style=for-the-badge) ![40+ merged PRs](https://img.shields.io/badge/40%2B%20merged%20PRs-238636?style=for-the-badge&logo=github&logoColor=white) ![NPTEL Java 100/100](https://img.shields.io/badge/NPTEL%20Java%20100%2F100-B8860B?style=for-the-badge)
+![40+ merged PRs](https://img.shields.io/badge/40%2B%20merged%20PRs-238636?style=for-the-badge&logo=github&logoColor=white) ![NPTEL Java 100/100](https://img.shields.io/badge/NPTEL%20Java%20100%2F100-B8860B?style=for-the-badge)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/divya-shree-s-a955313a9/)
 
@@ -23,35 +23,38 @@ B.E. CSE (AI & ML) student at Sathyabama Institute of Science and Technology, Ch
 
 ### [RE:GEN AI](https://github.com/DivyaShreeS09/RE-GEN-AI)
 **Multi-Agent Sustainability Intelligence Platform**  
-Seven collaborating agents audit water, energy and waste, prioritize findings by cost and impact, and quantify recommendations in CO₂ and financial terms.
+Transforms fragmented water, energy and waste data into actionable sustainability decisions, identifying resource losses and quantifying the financial and environmental impact of corrective actions.
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/DivyaShreeS09/RE-GEN-AI) [![Live demo](https://img.shields.io/badge/Live_demo-2563EB?style=flat-square&logo=vercel)](https://regenai-platform.vercel.app/)
 
 ### [CampusCanteen](https://github.com/DivyaShreeS09/CampusCanteen)
-**Project Head & Full-Stack Developer · WiCyS**  
-Digital campus ordering, staff approval, payment and pickup workflows.
+**Digital Campus Dining Platform**  
+Reimagines campus dining by connecting students and canteen staff through a unified ordering, payment and pickup experience designed to reduce queues and streamline service.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/DivyaShreeS09/CampusCanteen) [![Live demo](https://img.shields.io/badge/Live_demo-2563EB?style=flat-square&logo=vercel)](https://campuscanteen-app.vercel.app/)
 
 ### [SIST Management System](https://github.com/DivyaShreeS09/SIST-MANAGEMENT-SYSTEM)
-**Official campus project** · Multi-role dashboards for OD, lab and hostel requests, approvals and status tracking.
+**Institutional Workflow Platform**  
+Brings fragmented campus request and approval processes into one digital workspace, with role-based access and transparent status tracking.
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-B7950B?style=for-the-badge&logo=javascript&logoColor=white)
 
 ### [EventSync](https://github.com/DivyaShreeS09/EventSync)
-**Official campus project** · Inter-college event management with admin, organizer and student workflows, JWT authentication and analytics.
+**Inter-College Event Management Platform**  
+Connects organizers, administrators and participants across the entire event lifecycle, from event approval and team registration to operational analytics.
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404040?style=for-the-badge&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 ### [VentureForge AI](https://github.com/DivyaShreeS09/VentureForgeAI)
-**New version in development** · Multi-agent startup validation, business planning and machine learning.
+**Multi-Agent Startup Intelligence Platform · New version in development**  
+Transforms early-stage business ideas into structured, evidence-informed venture blueprints spanning market strategy, financial planning and risk assessment.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### AgriVision
-**Coming soon** · Agricultural intelligence.
+**Coming soon** · Agricultural intelligence for informed farming decisions.
 
 *More projects coming soon.*
 
@@ -73,7 +76,7 @@ Digital campus ordering, staff approval, payment and pickup workflows.
 
 - **PiBuddy — Software Contributor:** Voice control for a multimodal human-robot interaction rover; research paper in preparation.
 - **GSSoC 2026 — Contributor & Ambassador:** 40+ merged pull requests.
-- **WiCyS:** Smart Canteen Project Head & Full-Stack Developer; Campus Guide Frontend Developer.
+- **WiCyS:** CampusCanteen and Campus Guide development.
 - **GDSC SIST:** Technical Team Member; Sathyabamites Project Hub Frontend Developer.
 
 ## Selected certifications
