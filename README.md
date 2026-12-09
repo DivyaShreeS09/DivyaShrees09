@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/portfolio/hero.svg" width="100%" alt="Divya Shree S — AI/ML and Software Engineering"/>
+<img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/hero.svg" width="100%" alt="Divya Shree S — AI/ML and Software Engineering"/>
 
 </div>
 
@@ -51,9 +51,3 @@
 <img src="./assets/portfolio/activity-heading.svg" width="100%" alt="GitHub activity"/>
 
 <img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/activity.svg" width="100%" alt="GitHub activity dashboard"/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/snake.svg"/>
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/snake.svg" width="100%"/>
-</picture>
