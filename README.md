@@ -42,7 +42,7 @@
 
 <img src="./assets/portfolio/community-heading.svg" width="100%" alt="Tech Communities"/>
 
-<img src="./assets/portfolio/community.svg?v=2" width="100%" alt="HiveMind and GDSC SIST — Technical Team Member; WiCyS — Campus software development; GSSoC — Contributor and Ambassador"/>
+<img src="./assets/portfolio/community.svg?v=2" width="100%" alt="HiveMind and GDSC SIST — Technical Team Member; WiCyS — Technical Team Member; GSSoC — Contributor and Ambassador"/>
 
 <img src="./assets/portfolio/activity-heading.svg" width="100%" alt="GitHub activity"/>
 
