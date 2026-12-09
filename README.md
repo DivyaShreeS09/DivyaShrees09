@@ -1,10 +1,8 @@
 <div align="center">
 <img src="./assets/portfolio/hero.svg" width="100%" alt="Divya Shree S — AI/ML and Software Engineering"/>
 
-B.E. Computer Science & Engineering (AI & ML) · Sathyabama Institute of Science and Technology
+[LinkedIn](https://www.linkedin.com/in/divya-shree-s-a955313a9/)
 </div>
-
-<img src="./assets/portfolio/overview.svg" width="100%" alt="40+ GSSoC merged pull requests; 2 featured live demos; 5 featured project repositories"/>
 
 <img src="./assets/portfolio/about.svg" width="100%" alt="About me — AI/ML and full-stack developer building practical intelligent systems"/>
 
@@ -24,8 +22,6 @@ B.E. Computer Science & Engineering (AI & ML) · Sathyabama Institute of Science
 *More projects coming soon.*
 
 <img src="./assets/portfolio/stack-heading.svg" width="100%" alt="Technology stack"/>
-
-<img src="./assets/portfolio/stack.svg" width="100%" alt="Technology stack grouped by discipline"/>
 
 <div align="center">
 
@@ -54,6 +50,11 @@ B.E. Computer Science & Engineering (AI & ML) · Sathyabama Institute of Science
 <img src="./assets/portfolio/activity-heading.svg" width="100%" alt="GitHub activity"/>
 
 <img src="./assets/portfolio/activity.svg" width="100%" alt="GSSoC open source contributions"/>
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=DivyaShreeS09&amp;theme=tokyonight&amp;hide_border=true" width="90%" alt="GitHub contribution streak statistics"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DivyaShreeS09&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+</div>
 
 [Explore contributions and repositories](https://github.com/DivyaShreeS09?tab=overview)
 
