@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=180&section=header&text=Divya%20Shree%20S&fontColor=ffffff&fontSize=46&animation=fadeIn" alt="Divya Shree S"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0891b2&height=180&section=header&text=Divya%20Shree%20S&fontColor=ffffff&fontSize=46&animation=fadeIn" alt="Divya Shree S"/>
 
 **AI/ML & Full-Stack Developer · Multi-Agent Systems Builder**
 
@@ -82,15 +82,15 @@ Transforms early-stage ideas into structured venture blueprints through multi-ag
 
 **Programming & Web**
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-B7950B?style=for-the-badge&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404040?style=for-the-badge&logo=express&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-EAB308?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-475569?style=flat-square&logo=express&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **AI / Machine Learning**
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6554C0?style=for-the-badge) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-176B63?style=for-the-badge&logo=langgraph&logoColor=white) ![Generative AI](https://img.shields.io/badge/Generative%20AI-6554C0?style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-0D9488?style=flat-square&logo=langgraph&logoColor=white) ![Generative AI](https://img.shields.io/badge/Generative%20AI-7C3AED?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 **Tools & Platforms**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-4655C9?style=for-the-badge&logo=render&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00A6B5?style=for-the-badge&logo=canva&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-4655C9?style=flat-square&logo=render&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00A6B5?style=flat-square&logo=canva&logoColor=white)
 
 
 
@@ -100,16 +100,9 @@ Transforms early-stage ideas into structured venture blueprints through multi-ag
 - **GSSoC 2026:** Contributor & Ambassador · 40+ merged pull requests.
 - **GDSC & WiCyS:** Campus software development and technical community initiatives.
 
-## GitHub analytics
+## GitHub activity
 
-<div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=DivyaShreeS09&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics"/>
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DivyaShreeS09&layout=compact&theme=transparent&hide_border=true" alt="Repository languages"/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=DivyaShreeS09&theme=transparent&hide_border=true" alt="Contribution streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DivyaShreeS09&theme=github-compact&hide_border=true" alt="Contribution activity graph"/>
-</div>
+[![GitHub contributions](https://img.shields.io/badge/Explore-GitHub%20activity-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/DivyaShreeS09?tab=overview)
 
 ## Contribution snake
 
@@ -120,5 +113,5 @@ Transforms early-stage ideas into structured venture blueprints through multi-ag
 </picture>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0d1117&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:2563eb,100:7c3aed&height=100&section=footer" width="100%" alt=""/>
 </div>
