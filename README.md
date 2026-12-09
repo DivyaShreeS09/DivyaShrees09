@@ -1,7 +1,6 @@
 <div align="center">
 <img src="./assets/portfolio/hero.svg" width="100%" alt="Divya Shree S — AI/ML and Software Engineering"/>
 
-[LinkedIn](https://www.linkedin.com/in/divya-shree-s-a955313a9/)
 </div>
 
 <img src="./assets/portfolio/about.svg" width="100%" alt="About me — AI/ML and full-stack developer building practical intelligent systems"/>
@@ -9,17 +8,15 @@
 <img src="./assets/portfolio/work-heading.svg" width="100%" alt="Featured work"/>
 
 <p align="center">
-<a href="https://github.com/DivyaShreeS09/RE-GEN-AI"><img src="./assets/portfolio/regen.svg" width="49%" alt="RE:GEN AI — Turns resource losses into opportunities for waste recovery, cost savings and environmental impact."/></a>
-<a href="https://github.com/DivyaShreeS09/CampusCanteen"><img src="./assets/portfolio/canteen.svg" width="49%" alt="CampusCanteen — Connects ordering, payments and pickup to streamline campus dining for students and canteen staff."/></a>
+<a href="https://regenai-platform.vercel.app/"><img src="./assets/portfolio/regen.svg" width="49%" alt="RE:GEN AI — Turns resource losses into opportunities for waste recovery, cost savings and environmental impact."/></a>
+<a href="https://campuscanteen-app.vercel.app/"><img src="./assets/portfolio/canteen.svg" width="49%" alt="CampusCanteen — Connects ordering, payments and pickup to streamline campus dining for students and canteen staff."/></a>
 <a href="https://github.com/DivyaShreeS09/SIST-MANAGEMENT-SYSTEM"><img src="./assets/portfolio/sist.svg" width="49%" alt="SIST Management System — Brings campus requests, approvals and status tracking into a unified workspace."/></a>
 <a href="https://github.com/DivyaShreeS09/EventSync"><img src="./assets/portfolio/event.svg" width="49%" alt="EventSync — Unifies event approvals, registrations and operational analytics."/></a>
 <a href="https://github.com/DivyaShreeS09/VentureForgeAI"><img src="./assets/portfolio/venture.svg" width="49%" alt="VentureForge AI — Transforms ideas into structured venture blueprints with research, financial planning and risk analysis."/></a>
 <img src="./assets/portfolio/agri.svg" width="49%" alt="AgriVision — Coming soon."/>
+
 </p>
 
-**Live demos:** [RE:GEN AI](https://regenai-platform.vercel.app/) · [CampusCanteen](https://campuscanteen-app.vercel.app/)
-
-*More projects coming soon.*
 
 <img src="./assets/portfolio/stack-heading.svg" width="100%" alt="Technology stack"/>
 
@@ -51,10 +48,7 @@
 
 <img src="./assets/portfolio/activity.svg" width="100%" alt="GSSoC open source contributions"/>
 
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=DivyaShreeS09&amp;theme=tokyonight&amp;hide_border=true" width="90%" alt="GitHub contribution streak statistics"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DivyaShreeS09&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
-</div>
+
 
 [Explore contributions and repositories](https://github.com/DivyaShreeS09?tab=overview)
 
