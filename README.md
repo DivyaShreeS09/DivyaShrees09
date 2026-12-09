@@ -1,39 +1,57 @@
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=200&section=header&text=Divya%20Shree%20S&fontColor=ffffff&fontSize=48&animation=fadeIn" alt="Divya Shree S"/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Applied+AI+%7C+Machine+Learning;Building+intelligent+software+systems;Learning.+Building.+Improving." alt="Applied AI and software engineering"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AI%2FML+%26+Full-Stack+Developer;Multi-Agent+Systems+Builder;Learning.+Building.+Evolving." alt="AI/ML & Full-Stack Developer · Multi-Agent Systems Builder"/>
 </div>
 
 ## About me
 
-I'm **Divya Shree S**, a Computer Science and Engineering (AI & ML) student at Sathyabama Institute of Science and Technology, Chennai. I build applied AI systems, full-stack applications and practical solutions for real-world problems.
+**Building Intelligent Systems · AI/ML & Full-Stack Developer · Multi-Agent Systems Builder**
 
-Interested in AI/ML engineering, intelligent agents, research and software development.
+B.E. CSE (AI & ML) student at Sathyabama Institute of Science and Technology, Chennai. Explorer, tech enthusiast and builder — turning ideas into working AI systems with a strong focus on fundamentals and hands-on execution.
+
+**CGPA:** 9.11 · [LinkedIn](https://www.linkedin.com/in/divya-shree-s-a955313a9/)
 
 ## Featured projects
 
 | Project | Focus | Explore |
 | --- | --- | --- |
-| **RE:GEN AI** | Sustainability intelligence and resource recovery | [Repository](https://github.com/DivyaShreeS09/RE-GEN-AI) · [Live demo](https://regenai-platform.vercel.app/) |
-| **CampusCanteen** | Digital campus food ordering | [Repository](https://github.com/DivyaShreeS09/CampusCanteen) · [Live demo](https://campuscanteen-app.vercel.app/) |
-| **SIST Management System** | Campus management | [Repository](https://github.com/DivyaShreeS09/SIST-MANAGEMENT-SYSTEM) |
-| **EventSync** | Event management | [Repository](https://github.com/DivyaShreeS09/EventSync) |
-| **VentureForge AI** | Intelligent business planning | New version in development |
+| **RE:GEN AI** | 7-agent sustainability intelligence platform | [Repository](https://github.com/DivyaShreeS09/RE-GEN-AI) · [Live demo](https://regenai-platform.vercel.app/) |
+| **CampusCanteen** | Campus ordering and staff control system · Project Head & Full-Stack Developer | [Repository](https://github.com/DivyaShreeS09/CampusCanteen) · [Live demo](https://campuscanteen-app.vercel.app/) |
+| **SIST Management System** | Multi-role institution management | [Repository](https://github.com/DivyaShreeS09/SIST-MANAGEMENT-SYSTEM) |
+| **EventSync** | MERN inter-college event management | [Repository](https://github.com/DivyaShreeS09/EventSync) |
+| **VentureForge AI** | Multi-agent startup validation | [New version in development](https://github.com/DivyaShreeS09/VentureForgeAI) |
 | **AgriVision** | Agricultural intelligence | Coming soon |
 | **More projects** | New ideas and experiments | Coming soon |
 
 ## Technology stack
 
-**Languages**
+**Programming & Web**
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css" alt="Python, Java, JavaScript, TypeScript, HTML, CSS"/>
+<img src="https://skillicons.dev/icons?i=c,python,js,ts,react,nextjs,nodejs,express,tailwind,mongodb,postgres" alt="C, Python, JavaScript, TypeScript, React, Next.js, Node.js, Express.js, Tailwind CSS, MongoDB, PostgreSQL"/>
 
-**AI, data and backend**
+**AI / Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=sklearn,fastapi,nodejs,express,postgres,mongodb,sqlite" alt="Scikit-learn, FastAPI, Node.js, Express, PostgreSQL, MongoDB, SQLite"/>
+Machine Learning · scikit-learn · LangGraph · Generative AI · FastAPI
 
-**Frontend and development tools**
+**Tools**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,git,github,docker,vercel,vscode" alt="React, Next.js, Vite, Git, GitHub, Docker, Vercel, VS Code"/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel" alt="Git, GitHub, GitHub Actions, Vercel"/>
+
+Render · Canva
+
+## Experience & achievements
+
+- **PiBuddy — Software Contributor:** Voice control for a multimodal human-robot interaction rover; research paper in preparation.
+- **GSSoC 2026 — Contributor & Ambassador:** 40+ merged pull requests.
+- **WiCyS:** Smart Canteen Project Head & Full-Stack Developer; Campus Guide Frontend Developer.
+- **GDSC SIST:** Technical Team Member; Sathyabamites Project Hub Frontend Developer.
+
+## Selected certifications
+
+- NPTEL Programming in Java — Elite + Gold, 100/100
+- NPTEL Cloud Computing — Elite + Silver, 85/100
+- Machine Learning Specialization — Stanford Online / DeepLearning.AI
+- Google AI Essentials Specialization
 
 ## GitHub analytics
 
