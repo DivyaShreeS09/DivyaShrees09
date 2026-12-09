@@ -40,17 +40,17 @@
 
 </div>
 
-<img src="./assets/portfolio/community-heading.svg" width="100%" alt="Organizations"/>
+<img src="./assets/portfolio/community-heading.svg" width="100%" alt="Tech Communities"/>
 
-<img src="./assets/portfolio/community.svg" width="100%" alt="HiveMind and GDSC SIST — Technical Team Member; WiCyS — Campus software development; GSSoC — Contributor and Ambassador"/>
+<img src="./assets/portfolio/community.svg?v=2" width="100%" alt="HiveMind and GDSC SIST — Technical Team Member; WiCyS — Campus software development; GSSoC — Contributor and Ambassador"/>
 
 <img src="./assets/portfolio/activity-heading.svg" width="100%" alt="GitHub activity"/>
 
-<img src="./assets/portfolio/activity.svg" width="100%" alt="GSSoC open source contributions"/>
+<img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/activity.svg" width="100%" alt="GitHub activity dashboard"/>
 
 
 
-[Explore contributions and repositories](https://github.com/DivyaShreeS09?tab=overview)
+
 
 
 
