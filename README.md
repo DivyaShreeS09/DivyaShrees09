@@ -29,7 +29,7 @@
 
 **AI / Machine Learning**
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-0D9488?style=flat-square&logo=langgraph&logoColor=white) ![Generative AI](https://img.shields.io/badge/Generative%20AI-7C3AED?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-92702B?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-0D9488?style=flat-square&logo=langgraph&logoColor=white) ![Generative AI](https://img.shields.io/badge/Generative%20AI-92702B?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 **Tools & Platforms**
 
