@@ -4,7 +4,7 @@
 B.E. Computer Science & Engineering (AI & ML) · Sathyabama Institute of Science and Technology
 </div>
 
-## Featured work
+<img src="./assets/portfolio/work-heading.svg" width="100%" alt="Featured work"/>
 
 <p align="center">
 <a href="https://github.com/DivyaShreeS09/RE-GEN-AI"><img src="./assets/portfolio/regen.svg" width="49%" alt="RE:GEN AI — Turns resource losses into opportunities for waste recovery, cost savings and environmental impact."/></a>
@@ -19,7 +19,11 @@ B.E. Computer Science & Engineering (AI & ML) · Sathyabama Institute of Science
 
 *More projects coming soon.*
 
-## Technology stack
+<img src="./assets/portfolio/stack-heading.svg" width="100%" alt="Technology stack"/>
+
+<img src="./assets/portfolio/stack.svg" width="100%" alt="Technology stack grouped by discipline"/>
+
+<div align="center">
 
 
 **Programming & Web**
@@ -37,11 +41,13 @@ B.E. Computer Science & Engineering (AI & ML) · Sathyabama Institute of Science
 
 
 
-## Research & communities
+</div>
 
-<img src="./assets/portfolio/community.svg" width="100%" alt="HiveMind — Technical Team Member; GSSoC 2026 — Contributor and Ambassador, 40+ merged PRs; PiBuddy — voice-control development; GDSC and WiCyS"/>
+<img src="./assets/portfolio/community-heading.svg" width="100%" alt="Research & communities"/>
 
-## GitHub activity
+<img src="./assets/portfolio/community.svg" width="100%" alt="HiveMind and GDSC SIST — Technical Team Member; WiCyS — Campus software development; GSSoC — Contributor and Ambassador; PiBuddy — Human–Robot Interaction Research"/>
+
+<img src="./assets/portfolio/activity-heading.svg" width="100%" alt="GitHub activity"/>
 
 [Explore contributions and repositories](https://github.com/DivyaShreeS09?tab=overview)
 
