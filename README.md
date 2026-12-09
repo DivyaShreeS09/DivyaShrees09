@@ -11,33 +11,63 @@ B.E. CSE (AI & ML) student at Sathyabama Institute of Science and Technology, Ch
 
 **CGPA:** 9.11 · [LinkedIn](https://www.linkedin.com/in/divya-shree-s-a955313a9/)
 
+<div align="center">
+
+![CGPA 9.11](https://img.shields.io/badge/CGPA%209.11-2563EB?style=for-the-badge) ![40+ merged PRs](https://img.shields.io/badge/40%2B%20merged%20PRs-238636?style=for-the-badge&logo=github&logoColor=white) ![NPTEL Java 100/100](https://img.shields.io/badge/NPTEL%20Java%20100%2F100-B8860B?style=for-the-badge)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/divya-shree-s-a955313a9/)
+
+</div>
+
 ## Featured projects
 
-| Project | Focus | Explore |
-| --- | --- | --- |
-| **RE:GEN AI** | 7-agent sustainability intelligence platform | [Repository](https://github.com/DivyaShreeS09/RE-GEN-AI) · [Live demo](https://regenai-platform.vercel.app/) |
-| **CampusCanteen** | Campus ordering and staff control system · Project Head & Full-Stack Developer | [Repository](https://github.com/DivyaShreeS09/CampusCanteen) · [Live demo](https://campuscanteen-app.vercel.app/) |
-| **SIST Management System** | Multi-role institution management | [Repository](https://github.com/DivyaShreeS09/SIST-MANAGEMENT-SYSTEM) |
-| **EventSync** | MERN inter-college event management | [Repository](https://github.com/DivyaShreeS09/EventSync) |
-| **VentureForge AI** | Multi-agent startup validation | [New version in development](https://github.com/DivyaShreeS09/VentureForgeAI) |
-| **AgriVision** | Agricultural intelligence | Coming soon |
-| **More projects** | New ideas and experiments | Coming soon |
+### [RE:GEN AI](https://github.com/DivyaShreeS09/RE-GEN-AI)
+**Multi-Agent Sustainability Intelligence Platform**  
+Seven collaborating agents audit water, energy and waste, prioritize findings by cost and impact, and quantify recommendations in CO₂ and financial terms.
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/DivyaShreeS09/RE-GEN-AI) [![Live demo](https://img.shields.io/badge/Live_demo-2563EB?style=flat-square&logo=vercel)](https://regenai-platform.vercel.app/)
+
+### [CampusCanteen](https://github.com/DivyaShreeS09/CampusCanteen)
+**Project Head & Full-Stack Developer · WiCyS**  
+Digital campus ordering, staff approval, payment and pickup workflows.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white)
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/DivyaShreeS09/CampusCanteen) [![Live demo](https://img.shields.io/badge/Live_demo-2563EB?style=flat-square&logo=vercel)](https://campuscanteen-app.vercel.app/)
+
+### [SIST Management System](https://github.com/DivyaShreeS09/SIST-MANAGEMENT-SYSTEM)
+**Official campus project** · Multi-role dashboards for OD, lab and hostel requests, approvals and status tracking.
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-B7950B?style=for-the-badge&logo=javascript&logoColor=white)
+
+### [EventSync](https://github.com/DivyaShreeS09/EventSync)
+**Official campus project** · Inter-college event management with admin, organizer and student workflows, JWT authentication and analytics.
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404040?style=for-the-badge&logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+### [VentureForge AI](https://github.com/DivyaShreeS09/VentureForgeAI)
+**New version in development** · Multi-agent startup validation, business planning and machine learning.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### AgriVision
+**Coming soon** · Agricultural intelligence.
+
+*More projects coming soon.*
 
 ## Technology stack
 
 **Programming & Web**
 
-<img src="https://skillicons.dev/icons?i=c,python,js,ts,react,nextjs,nodejs,express,tailwind,mongodb,postgres" alt="C, Python, JavaScript, TypeScript, React, Next.js, Node.js, Express.js, Tailwind CSS, MongoDB, PostgreSQL"/>
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-B7950B?style=for-the-badge&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404040?style=for-the-badge&logo=express&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **AI / Machine Learning**
 
-Machine Learning · scikit-learn · LangGraph · Generative AI · FastAPI
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6554C0?style=for-the-badge) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-176B63?style=for-the-badge&logo=langgraph&logoColor=white) ![Generative AI](https://img.shields.io/badge/Generative%20AI-6554C0?style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-**Tools**
+**Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel" alt="Git, GitHub, GitHub Actions, Vercel"/>
-
-Render · Canva
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-4655C9?style=for-the-badge&logo=render&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00A6B5?style=for-the-badge&logo=canva&logoColor=white)
 
 ## Experience & achievements
 
