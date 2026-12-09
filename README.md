@@ -40,9 +40,9 @@
 
 </div>
 
-<img src="./assets/portfolio/community-heading.svg" width="100%" alt="Research & communities"/>
+<img src="./assets/portfolio/community-heading.svg" width="100%" alt="Organizations"/>
 
-<img src="./assets/portfolio/community.svg" width="100%" alt="HiveMind and GDSC SIST — Technical Team Member; WiCyS — Campus software development; GSSoC — Contributor and Ambassador; PiBuddy — Human–Robot Interaction Research"/>
+<img src="./assets/portfolio/community.svg" width="100%" alt="HiveMind and GDSC SIST — Technical Team Member; WiCyS — Campus software development; GSSoC — Contributor and Ambassador"/>
 
 <img src="./assets/portfolio/activity-heading.svg" width="100%" alt="GitHub activity"/>
 
