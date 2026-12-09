@@ -42,8 +42,18 @@
 
 <img src="./assets/portfolio/community-heading.svg" width="100%" alt="Tech Communities"/>
 
-<img src="./assets/portfolio/community.svg?v=2" width="100%" alt="HiveMind and GDSC SIST — Technical Team Member; WiCyS — Technical Team Member; GSSoC — Contributor and Ambassador"/>
+<img src="./assets/portfolio/community.svg" width="100%" alt="HiveMind, GDSC SIST and WiCyS — Technical Team Member"/>
+
+<img src="./assets/portfolio/opensource-heading.svg" width="100%" alt="Open Source Contributions"/>
+
+<img src="./assets/portfolio/opensource.svg" width="100%" alt="GSSoC 2026 — Top 2% Contributor, Contributor and Ambassador, 40+ merged pull requests, 11 achievement badges"/>
 
 <img src="./assets/portfolio/activity-heading.svg" width="100%" alt="GitHub activity"/>
 
 <img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/activity.svg" width="100%" alt="GitHub activity dashboard"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/snake.svg"/>
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/snake.svg" width="100%"/>
+</picture>
