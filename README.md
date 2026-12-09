@@ -1,84 +1,26 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:2563eb,100:0891b2&height=180&section=header&text=Divya%20Shree%20S&fontColor=ffffff&fontSize=46&animation=fadeIn" alt="Divya Shree S"/>
-
-**AI/ML & Full-Stack Developer · Multi-Agent Systems Builder**
+<img src="./assets/portfolio/hero.svg" width="100%" alt="Divya Shree S — AI/ML and Software Engineering"/>
 
 B.E. Computer Science & Engineering (AI & ML) · Sathyabama Institute of Science and Technology
-
 </div>
 
-## Featured projects
+## Featured work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+<a href="https://github.com/DivyaShreeS09/RE-GEN-AI"><img src="./assets/portfolio/regen.svg" width="49%" alt="RE:GEN AI — Turns resource losses into opportunities for waste recovery, cost savings and environmental impact."/></a>
+<a href="https://github.com/DivyaShreeS09/CampusCanteen"><img src="./assets/portfolio/canteen.svg" width="49%" alt="CampusCanteen — Connects ordering, payments and pickup to streamline campus dining for students and canteen staff."/></a>
+<a href="https://github.com/DivyaShreeS09/SIST-MANAGEMENT-SYSTEM"><img src="./assets/portfolio/sist.svg" width="49%" alt="SIST Management System — Brings campus requests, approvals and status tracking into a unified workspace."/></a>
+<a href="https://github.com/DivyaShreeS09/EventSync"><img src="./assets/portfolio/event.svg" width="49%" alt="EventSync — Unifies event approvals, registrations and operational analytics."/></a>
+<a href="https://github.com/DivyaShreeS09/VentureForgeAI"><img src="./assets/portfolio/venture.svg" width="49%" alt="VentureForge AI — Transforms ideas into structured venture blueprints with research, financial planning and risk analysis."/></a>
+<img src="./assets/portfolio/agri.svg" width="49%" alt="AgriVision — Coming soon."/>
+</p>
 
-### [RE:GEN AI](https://github.com/DivyaShreeS09/RE-GEN-AI)
-**Sustainability Intelligence**
-
-Turns resource losses into actionable opportunities for cost savings, waste reduction and environmental impact through multi-agent intelligence.
-
-[Source code](https://github.com/DivyaShreeS09/RE-GEN-AI) · [Live demo](https://regenai-platform.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### [CampusCanteen](https://github.com/DivyaShreeS09/CampusCanteen)
-**Digital Campus Dining**
-
-Connects students and canteen staff through a unified ordering, payment and pickup experience designed to replace long queues with efficient service.
-
-[Source code](https://github.com/DivyaShreeS09/CampusCanteen) · [Live demo](https://campuscanteen-app.vercel.app/)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### [SIST Management System](https://github.com/DivyaShreeS09/SIST-MANAGEMENT-SYSTEM)
-**Institutional Workflow Management**
-
-Digitizes campus requests, approvals and status tracking in a unified workspace for students and administrators.
-
-</td>
-<td valign="top">
-
-### [EventSync](https://github.com/DivyaShreeS09/EventSync)
-**Inter-College Event Management**
-
-Unifies event approvals, team registrations and operational analytics across administrators, organizers and participants.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### [VentureForge AI](https://github.com/DivyaShreeS09/VentureForgeAI)
-**Startup Intelligence**
-
-Transforms early-stage ideas into structured venture blueprints through multi-agent research, financial planning and risk analysis.
-
-*New version in development*
-
-</td>
-<td valign="top">
-
-### AgriVision
-**Agricultural Intelligence**
-
-*Coming soon*
-
-</td>
-</tr>
-</table>
-
-<div align="center">
+**Live demos:** [RE:GEN AI](https://regenai-platform.vercel.app/) · [CampusCanteen](https://campuscanteen-app.vercel.app/)
 
 *More projects coming soon.*
 
-</div>
-
 ## Technology stack
+
 
 **Programming & Web**
 
@@ -94,17 +36,16 @@ Transforms early-stage ideas into structured venture blueprints through multi-ag
 
 
 
-## Beyond projects
 
-- **PiBuddy:** Voice-control development for multimodal human-robot interaction; research paper in preparation.
-- **GSSoC 2026:** Contributor & Ambassador · 40+ merged pull requests.
-- **GDSC & WiCyS:** Campus software development and technical community initiatives.
+## Research & communities
+
+<img src="./assets/portfolio/community.svg" width="100%" alt="HiveMind — Technical Team Member; GSSoC 2026 — Contributor and Ambassador, 40+ merged PRs; PiBuddy — voice-control development; GDSC and WiCyS"/>
 
 ## GitHub activity
 
-[![GitHub contributions](https://img.shields.io/badge/Explore-GitHub%20activity-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/DivyaShreeS09?tab=overview)
+[Explore contributions and repositories](https://github.com/DivyaShreeS09?tab=overview)
 
-## Contribution snake
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/snake-dark.svg"/>
@@ -112,6 +53,4 @@ Transforms early-stage ideas into structured venture blueprints through multi-ag
   <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/snake.svg"/>
 </picture>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:2563eb,100:7c3aed&height=100&section=footer" width="100%" alt=""/>
-</div>
+
