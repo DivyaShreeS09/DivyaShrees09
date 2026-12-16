@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/hero.svg?v=obsidian-metal-3" width="100%" alt="Divya Shree S — AI/ML and Software Engineering"/>
+<img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/output/hero.svg?v=uppercase-name" width="100%" alt="DIVYA SHREE.S — AI/ML and Software Engineering"/>
 
 </div>
 
@@ -10,10 +10,10 @@
 <p align="center">
 <a href="https://regenai-platform.vercel.app/"><img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/e9baa58bf66ec846c9cba02194d203ac41e6e4e2/assets/portfolio/regen.svg" width="49%" alt="RE:GEN AI — Turns resource losses into opportunities for waste recovery, cost savings and environmental impact."/></a>
 <a href="https://campuscanteen-app.vercel.app/"><img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/e9baa58bf66ec846c9cba02194d203ac41e6e4e2/assets/portfolio/canteen.svg" width="49%" alt="CampusCanteen — Connects ordering, payments and pickup to streamline campus dining for students and canteen staff."/></a>
-<a href="https://github.com/DivyaShreeS09/SIST-MANAGEMENT-SYSTEM"><img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/e9baa58bf66ec846c9cba02194d203ac41e6e4e2/assets/portfolio/sist.svg" width="49%" alt="SIST Management System — Brings campus requests, approvals and status tracking into a unified workspace."/></a>
+<a href="https://github.com/DivyaShreeS09/SIST-MANAGEMENT-"><img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/e9baa58bf66ec846c9cba02194d203ac41e6e4e2/assets/portfolio/sist.svg" width="49%" alt="SIST Management System — Brings campus requests, approvals and status tracking into a unified workspace."/></a>
 <a href="https://github.com/DivyaShreeS09/EventSync"><img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/e9baa58bf66ec846c9cba02194d203ac41e6e4e2/assets/portfolio/event.svg" width="49%" alt="EventSync — Unifies event approvals, registrations and operational analytics."/></a>
 <a href="https://github.com/DivyaShreeS09/VentureForgeAI"><img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/e9baa58bf66ec846c9cba02194d203ac41e6e4e2/assets/portfolio/venture.svg" width="49%" alt="VentureForge AI — Transforms ideas into structured venture blueprints with research, financial planning and risk analysis."/></a>
-<img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/e9baa58bf66ec846c9cba02194d203ac41e6e4e2/assets/portfolio/agri.svg" width="49%" alt="AgriVision — In Development."/>
+<img src="https://raw.githubusercontent.com/DivyaShreeS09/DivyaShrees09/main/assets/portfolio/agri.svg?v=in-development" width="49%" alt="AgriVision — In Development."/>
 
 </p>
 
